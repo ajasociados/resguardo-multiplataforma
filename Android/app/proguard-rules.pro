@@ -1,0 +1,17 @@
+# Lectura del chip (JMRTD/Scuba) y criptografía: usan reflexión y nombres de clases en texto.
+-keep class org.jmrtd.** { *; }
+-keep class net.sf.scuba.** { *; }
+-keep class org.bouncycastle.** { *; }
+-keep class jj2000.** { *; }
+-keep class colorspace.** { *; }
+-keep class icc.** { *; }
+-dontwarn org.jmrtd.**
+-dontwarn net.sf.scuba.**
+-dontwarn org.bouncycastle.**
+-dontwarn jj2000.**
+-dontwarn colorspace.**
+-dontwarn icc.**
+-dontwarn javax.naming.**
+-dontwarn java.awt.**
+-dontwarn javax.imageio.**
+-dontwarn org.ejbca.**

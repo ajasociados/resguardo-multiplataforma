@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AID propio de Resguardo: F0 + «RESGUARDO» en ASCII (igual que NfcShare.AID). Solo con el teléfono desbloqueado. -->
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/nfc_service"
+    android:requireDeviceUnlock="true">
+    <aid-group android:category="other" android:description="@string/nfc_service">
+        <aid-filter android:name="F052455347554152444F" />
+    </aid-group>
+</host-apdu-service>

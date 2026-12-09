@@ -1,0 +1,67 @@
+Ficha de Google Play de Resguardo (rd.ajasociados.vigentedoc)
+
+ARCHIVO PARA SUBIR
+  dist/Resguardo-1.4.aab   (versión 1.4, código 5; firmado con la clave de subida)
+  Clave de subida: ../keys-seguras/resguardo-release.jks (alias "resguardo"; contraseñas en Android/keystore.properties).
+  ¡Guárdala con copia! Sin ella no se pueden subir actualizaciones (Google puede reemplazarla, pero tarda días).
+  En «Firma de apps de Google Play» aceptar que Google administre la clave de la app (lo normal).
+
+POLÍTICA DE PRIVACIDAD
+  Publicada (16-nov-2026) en Hostverge: public_html/resguardo/privacidad.html (editada desde el File Manager de cp.hostverge.com)
+  URL para Play Console: https://www.ayjasociados.com/resguardo/privacidad.html
+
+FICHA DE LA TIENDA (Crecimiento › Presencia en Play Store › Ficha principal)
+  Nombre: Resguardo
+  Descripción breve: descripcion-corta.txt (línea ES; la EN para la traducción en inglés)
+  Descripción completa: descripcion-completa-es.txt / descripcion-completa-en.txt
+  Icono 512×512: graficos/icono-512.png
+  Gráfico destacado 1024×500: graficos/destacado-1024x500.png
+  Capturas del teléfono: graficos/captura-*.png
+  Categoría: Productividad · Correo de contacto: el de AJ Asociados
+
+CONTENIDO DE LA APP (Política › Contenido de la app)
+  Acceso a la app: todo funciona sin cuenta ni contraseña (el bloqueo es el del propio teléfono).
+  Anuncios: No contiene anuncios.
+  Clasificación de contenido: Utilidad/Productividad; responder «No» a violencia, sexo, drogas, apuestas,
+    interacción entre usuarios y compras. Comparte datos con otras apps solo cuando el usuario lo elige.
+  Público objetivo: 18 años o más (no dirigida a niños).
+  App de noticias: No. · Apps gubernamentales: No (no es oficial). · Funciones financieras: Ninguna.
+  App de salud: marcar «Otras apps de salud» / Información médica personal (ficha de emergencia).
+
+SEGURIDAD DE LOS DATOS
+  ¿Recopila o comparte datos?  NO. Todo se procesa y se guarda solo en el teléfono; nada se envía a un servidor.
+  (Google indica que los datos que nunca salen del dispositivo no cuentan como «recopilados».
+   Compartir un documento por WhatsApp/correo lo inicia el usuario, así que no cuenta como «compartir».)
+  Cifrado en tránsito: no aplica (no transmite). Borrado de datos: se borran desde la app o al desinstalarla.
+
+DECLARACIÓN DE HEALTH CONNECT (Política › Contenido de la app › Permisos de Health Connect)
+  Permisos: READ_HEIGHT y READ_WEIGHT (solo lectura).
+  Para qué: completar la estatura y el peso de la ficha de emergencia del usuario, que puede mostrar a
+    personal médico o compartir con sus familiares. Se leen una vez cuando el usuario toca «Completar
+    automáticamente»; se guardan solo en el teléfono; no se comparten ni se usan para publicidad.
+  Pantalla de privacidad: HealthPrivacyActivity (se abre desde Health Connect › Resguardo).
+
+PERMISO DE CONTACTOS
+  Se usa para llenar la ficha desde la tarjeta que elige el usuario y para elegir contactos de emergencia.
+
+VERSIÓN
+  Probar primero en «Prueba interna» (subir el .aab, añadir tu correo como probador). Luego
+  «Producción › Crear versión › Enviar a revisión». Las cuentas personales nuevas deben hacer una
+  prueba cerrada con 12 probadores durante 14 días antes de poder publicar en producción.
+
+NOTA: la app instalada en tu teléfono hasta ahora estaba firmada con la clave de prueba. Para instalar
+la de Google Play hay que desinstalarla antes (se borran los datos de esa instalación: envía antes tu
+perfil con documentos a la Mac o a otro teléfono si quieres conservarlos).
+
+ESTADO (16-nov-2026)
+  App creada en Play Console (cuenta areito01). Todo llenado; prueba cerrada «Closed testing - Alpha» con la 1.3,
+  178 países y la lista «Testers TravelsERD» (12). Falta: «Enviar 16 cambios a revisión» en Publishing overview
+  y luego 14 días de prueba cerrada con 12 probadores antes de pedir producción.
+  Gráficos y .aab también en Google Drive › «Resguardo Play».
+
+RECHAZO 16-nov-2026 y arreglo
+  Google rechazó la 1.3: en «Apps de salud» se declaró «Emergencia y primeros auxilios» (categoría médica) y las apps
+  médicas solo se pueden publicar desde una cuenta de ORGANIZACIÓN (areito01 es personal).
+  Arreglo: la 1.4 quita Health Connect de Android (sin permisos de salud). Declaración cambiada a «Otro» con la
+  explicación; cuando la 1.4 sea la versión activa, Play debería permitir «mi app no tiene funciones de salud» (cámbialo).
+  No volver a declarar categorías médicas mientras la cuenta sea personal.
